@@ -1,0 +1,10 @@
+[project]
+name = "poker-gto"
+version = "0.1.0"
+description = "GTO-based poker study tool"
+requires-python = ">=3.11"
+
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

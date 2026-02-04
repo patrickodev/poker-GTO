@@ -1,0 +1,51 @@
+Poker Hand #TM5545919988: Tournament #260963622, Mini Heater $2.50 [Bounty Turbo] Hold'em No Limit - Level29(15,000/30,000) - 2026/02/03 21:29:48
+Table '90' 8-max Seat #8 is the button
+Seat 1: 32723c20 (463,492 in chips)
+Seat 2: Hero (316,076 in chips)
+Seat 3: b94283b3 (362,340 in chips)
+Seat 4: af1eb0e7 (562,524 in chips)
+Seat 5: 45a721ac (1,256,657 in chips)
+Seat 6: c05ba56c (179,386 in chips)
+Seat 8: 87fc8878 (733,639 in chips)
+87fc8878: posts the ante 4,500
+c05ba56c: posts the ante 4,500
+45a721ac: posts the ante 4,500
+32723c20: posts the ante 4,500
+Hero: posts the ante 4,500
+b94283b3: posts the ante 4,500
+af1eb0e7: posts the ante 4,500
+32723c20: posts small blind 15,000
+Hero: posts big blind 30,000
+*** HOLE CARDS ***
+Dealt to 32723c20 
+Dealt to Hero [Jc Jh]
+Dealt to b94283b3 
+Dealt to af1eb0e7 
+Dealt to 45a721ac 
+Dealt to c05ba56c 
+Dealt to 87fc8878 
+b94283b3: folds
+af1eb0e7: folds
+45a721ac: folds
+c05ba56c: folds
+87fc8878: raises 30,000 to 60,000
+32723c20: folds
+Hero: raises 251,576 to 311,576 and is all-in
+87fc8878: calls 251,576
+Hero: shows [Jc Jh]
+87fc8878: shows [As 3s]
+*** FLOP *** [2s 9d Qs]
+*** TURN *** [2s 9d Qs] [Ac]
+*** RIVER *** [2s 9d Qs Ac] [Ah]
+*** SHOWDOWN ***
+87fc8878 collected 669,652 from pot
+*** SUMMARY ***
+Total pot 669,652 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2s 9d Qs Ac Ah]
+Seat 1: 32723c20 (small blind) folded before Flop
+Seat 2: Hero (big blind) showed [Jc Jh] and lost with two pair, Aces and Jacks
+Seat 3: b94283b3 folded before Flop
+Seat 4: af1eb0e7 folded before Flop
+Seat 5: 45a721ac folded before Flop
+Seat 6: c05ba56c folded before Flop
+Seat 8: 87fc8878 (button) showed [As 3s] and won (669,652) with three of a kind, Aces
